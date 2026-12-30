@@ -1,1 +1,1 @@
-from .domain import Team, Client
+from .domain import Team, Client, DayOfWeek, Schedule
